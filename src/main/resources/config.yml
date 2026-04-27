@@ -1,0 +1,9 @@
+anti_dupe:
+  enabled: true
+  max_restore_per_death: 1
+  drop_scan_radius: 8.0
+  record_expiry_minutes: 20
+  cleanup_interval_seconds: 60
+  messages:
+    blocked_second_restore: "&cYou already restored this death."
+    cleanup_success: "&aRestore cleanup complete. Removed %count% tracked drop entities."

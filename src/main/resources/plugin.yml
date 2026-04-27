@@ -1,0 +1,7 @@
+name: MinecraftInventoryRollbackFix
+version: 1.0.1
+main: com.example.minecraftinventoryrollbackfix.InventoryRollbackAntiDupePlugin
+api-version: '1.13'
+description: Anti-dupe death-drop cleanup integration for InventoryRollbackPlus restore workflows.
+softdepend:
+  - InventoryRollbackPlus
